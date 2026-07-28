@@ -1,7 +1,0 @@
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "msd:item/catenary_connector",
-    "layer1": "msd:item/catenary_selected"
-  }
-}
