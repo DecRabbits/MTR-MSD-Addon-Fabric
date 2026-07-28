@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "msd",
+  "version": "${version}",
+  "name": "MTR Station Decoration Addon",
+  "description": "A Station Decoration Addon for the Minecraft Transit Railway Mod",
+  "authors": [
+    "AIDA64S#4031",
+    "Santorsia#3166",
+    "Nemo#3465"
+  ],
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "top.mcmtr.MSDMainFabric"
+    ],
+    "client": [
+      "top.mcmtr.MSDMainFabricClient"
+    ],
+    "modmenu": [
+      "top.mcmtr.ModMenuConfig"
+    ]
+  },
+  "mixins": [
+    "msd.mixins.json",
+    "msd-common.mixins.json"
+  ],
+  "depends": {
+    "fabric": "*",
+    "minecraft": ">=1.20.1",
+    "mtr": ">=1.20.1-3.5.6"
+  }
+}

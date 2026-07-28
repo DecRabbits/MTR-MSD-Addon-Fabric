@@ -1,0 +1,61 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.6/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Architect Plugin: 3.4.164
+Minecraft version: 1.20.1
+Version parts: [1, 20, 1]
+Architectury Loom: 1.6.422
+You are using an outdated version of Architectury Loom! This version will not receive any support, please consider updating!
+Fabric Loader: 0.19.3
+Forge: 1.20.1-47.4.21
+Fabric API: 0.92.11+1.20.1
+Mod Menu: 7.2.2
+Architectury: 9.2.14
+Download https://storage.zbx1425.cn/mtr-artifacts/Minecraft-Mappings/1.20.zip
+Skipping forge runtime copy - YMTR does not support Forge
+
+> Configure project :common
+architectury's common() is deprecated, use common(String... platforms) instead
+
+The message received from the daemon indicates that the daemon has disappeared.
+Build request sent: Build{id=9d01a76a-feb7-4d6c-9f5c-f530962e0565, currentDir=E:\AstrBot_Docs\TUMC\YMTR_MSD_Port\src\MTR-Station-Decoration-Addon-mtr-3.2.2-1.20}
+Attempting to read last messages from the daemon log...
+Daemon pid: 7592
+  log file: C:\Users\Administrator\.gradle\daemon\8.6\daemon-7592.out.log
+----- Last  20 lines from daemon log file - daemon-7592.out.log -----
+2026-07-20T16:03:35.115+0800 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] The daemon will no longer process any standard input.
+2026-07-20T16:03:35.116+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.RequestStopIfSingleUsedDaemon] Requesting daemon stop after processing Build{id=9d01a76a-feb7-4d6c-9f5c-f530962e0565, currentDir=E:\AstrBot_Docs\TUMC\YMTR_MSD_Port\src\MTR-Station-Decoration-Addon-mtr-3.2.2-1.20}
+2026-07-20T16:03:35.116+0800 [LIFECYCLE] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Daemon will be stopped at the end of the build 
+2026-07-20T16:03:35.116+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Stop as soon as idle requested. The daemon is busy: true
+2026-07-20T16:03:35.116+0800 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon stop has been requested. Sleeping until state changes.
+2026-07-20T16:03:35.117+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2026-07-20T16:03:35.117+0800 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=fa50a4a4-b43f-4cb6-8128-329064108167,javaHome=C:\Users\Administrator\AppData\Local\Programs\Eclipse Adoptium\jdk-17.0.14.7-hotspot,daemonRegistryDir=C:\Users\Administrator\.gradle\daemon,pid=7592,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,daemonOpts=--add-opens=java.base/java.util=ALL-UNNAMED,--add-opens=java.base/java.lang=ALL-UNNAMED,--add-opens=java.base/java.lang.invoke=ALL-UNNAMED,--add-opens=java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens=java.base/java.nio.charset=ALL-UNNAMED,--add-opens=java.base/java.net=ALL-UNNAMED,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx4096M,-Dfile.encoding=GBK,-Duser.country=CN,-Duser.language=zh,-Duser.variant]
+Architect Plugin: 3.4.164
+Minecraft version: 1.20.1
+Version parts: [1, 20, 1]
+Architectury Loom: 1.6.422
+You are using an outdated version of Architectury Loom! This version will not receive any support, please consider updating!
+Fabric Loader: 0.19.3
+Forge: 1.20.1-47.4.21
+Fabric API: 0.92.11+1.20.1
+Mod Menu: 7.2.2
+Architectury: 9.2.14
+Download https://storage.zbx1425.cn/mtr-artifacts/Minecraft-Mappings/1.20.zip
+Skipping forge runtime copy - YMTR does not support Forge
+architectury's common() is deprecated, use common(String... platforms) instead
+----- End of the daemon log -----
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Gradle build daemon disappeared unexpectedly (it may have been killed or may have crashed)
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+E:\AstrBot_Docs\TUMC\YMTR_MSD_Port\src\MTR-Station-Decoration-Addon-mtr-3.2.2-1.20>

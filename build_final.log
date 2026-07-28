@@ -1,0 +1,90 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.6/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Architect Plugin: 3.4.164
+Minecraft version: 1.20.1
+Version parts: [1, 20, 1]
+Architectury Loom: 1.6.422
+You are using an outdated version of Architectury Loom! This version will not receive any support, please consider updating!
+Fabric Loader: 0.19.3
+Forge: 1.20.1-47.4.22
+Fabric API: 0.92.11+1.20.1
+Mod Menu: 7.2.2
+Architectury: 9.2.14
+Download https://storage.zbx1425.cn/mtr-artifacts/Minecraft-Mappings/1.20.zip
+Skipping forge runtime copy - YMTR does not support Forge
+
+> Configure project :common
+architectury's common() is deprecated, use common(String... platforms) instead
+Not publishing sources jar as it was not found. Use java.withSourcesJar() to fix.
+
+> Configure project :fabric
+Not publishing sources jar as it was not found. Use java.withSourcesJar() to fix.
+
+> Task :setupFiles UP-TO-DATE
+> Task :compileJava NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+> Task :jar
+> Task :javadoc NO-SOURCE
+> Task :javadocJar
+> Task :sourcesJar
+> Task :assemble
+> Task :compileTestJava NO-SOURCE
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :test NO-SOURCE
+> Task :check UP-TO-DATE
+
+> Task :setupLibrary
+Using cached mtr-common.jar
+Using cached mtr-fabric.jar
+WARNING: YMTR is Fabric-only. Forge build is NOT supported.
+
+> Task :build
+> Task :common:compileJava UP-TO-DATE
+> Task :common:processResources UP-TO-DATE
+> Task :common:classes UP-TO-DATE
+> Task :common:jar UP-TO-DATE
+> Task :common:compileTestJava NO-SOURCE
+> Task :common:processTestResources NO-SOURCE
+> Task :common:testClasses UP-TO-DATE
+> Task :common:test NO-SOURCE
+> Task :common:validateAccessWidener UP-TO-DATE
+> Task :common:check UP-TO-DATE
+> Task :common:transformProductionFabric UP-TO-DATE
+
+> Task :common:transformProductionForge
+[Architectury Transformer] Read classpath in 3.065 s
+[Architectury Transformer] Transformed jar with 7 transformer(s) in 5.035 s
+
+> Task :fabric:compileJava UP-TO-DATE
+> Task :fabric:processResources UP-TO-DATE
+> Task :fabric:classes UP-TO-DATE
+> Task :fabric:jar UP-TO-DATE
+> Task :fabric:shadowJar UP-TO-DATE
+> Task :fabric:remapJar UP-TO-DATE
+> Task :fabric:remapSourcesJar SKIPPED
+> Task :fabric:assemble UP-TO-DATE
+> Task :fabric:compileTestJava NO-SOURCE
+> Task :fabric:processTestResources NO-SOURCE
+> Task :fabric:testClasses UP-TO-DATE
+> Task :fabric:test NO-SOURCE
+> Task :fabric:validateAccessWidener UP-TO-DATE
+> Task :fabric:check UP-TO-DATE
+> Task :fabric:build UP-TO-DATE
+> Task :fabric:moveFabricBuilds
+> Task :common:remapJar
+> Task :common:remapSourcesJar SKIPPED
+> Task :common:assemble
+> Task :common:build
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.6/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1m 17s
+18 actionable tasks: 7 executed, 11 up-to-date

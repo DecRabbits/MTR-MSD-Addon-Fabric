@@ -1,0 +1,85 @@
+plugins {
+    id "com.github.johnrengelman.shadow"
+}
+
+architectury {
+    platformSetupLoomIde()
+    fabric()
+}
+
+loom {
+    accessWidenerPath = project(":common").loom.accessWidenerPath
+}
+
+configurations {
+    common
+    shadowCommon
+    compileClasspath.extendsFrom common
+    runtimeClasspath.extendsFrom common
+    developmentFabric.extendsFrom common
+}
+
+dependencies {
+    modImplementation "net.fabricmc:fabric-loader:${rootProject.fabric_loader_version[1]}"
+    modApi "com.terraformersmc:modmenu:${rootProject.mod_menu_data[0]}"
+    modApi "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_api_data[0]}"
+
+    common(project(path: ":common", configuration: "namedElements")) { transitive false }
+    shadowCommon(project(path: ":common", configuration: "transformProductionFabric")) { transitive false }
+}
+
+processResources {
+    inputs.property "version", project.version
+
+    filesMatching("fabric.mod.json") {
+        expand "version": project.version
+    }
+}
+
+shadowJar {
+    exclude "architectury.common.json"
+
+    configurations = [project.configurations.shadowCommon]
+    archiveClassifier = "dev-shadow"
+}
+
+remapJar {
+    input.set shadowJar.archiveFile
+    dependsOn shadowJar
+    archiveClassifier = null
+}
+
+components.java {
+    withVariantsFromConfiguration(project.configurations.shadowRuntimeElements) {
+        skip()
+    }
+}
+
+task moveFabricBuilds() {
+    doLast {
+        delete fileTree("../build").matching {
+            include "**/MTR-MSD-Addon-fabric*"
+        }
+        copy {
+            from "build/libs"
+            into "../build/release"
+            exclude "*dev-shadow.jar"
+            rename "(.+)", "MTR-MSD-Addon-fabric-${rootProject.version.split("-")[0]}-${rootProject.mtr_version}-${rootProject.mod_version}.jar"
+            duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+        }
+        copy {
+            from "../build/release"
+            into "../build/latest"
+            rename { fileName -> fileName.replace(rootProject.mod_version, "latest") }
+            duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+        }
+    }
+}
+
+afterEvaluate {
+	for (def task in it.tasks) {
+		if (task == tasks.build) {
+			task.finalizedBy tasks.moveFabricBuilds
+		}
+	}
+}

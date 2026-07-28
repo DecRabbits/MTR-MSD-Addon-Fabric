@@ -1,0 +1,18 @@
+Compiled from "IBlock.java"
+public interface mtr.block.IBlock {
+  public static final net.minecraft.class_2754<net.minecraft.class_2756> HALF;
+  public static final net.minecraft.class_2754<mtr.block.IBlock$EnumThird> THIRD;
+  public static final net.minecraft.class_2754<mtr.block.IBlock$EnumSide> SIDE_EXTENDED;
+  public static final net.minecraft.class_2754<mtr.block.IBlock$EnumSide> SIDE;
+  public default <T extends java.lang.Comparable<T>> void propagate(net.minecraft.class_1937, net.minecraft.class_2338, net.minecraft.class_2350, net.minecraft.class_2769<T>, int);
+  public default void propagate(net.minecraft.class_1937, net.minecraft.class_2338, net.minecraft.class_2350, java.util.function.Consumer<net.minecraft.class_2338>, int);
+  public static net.minecraft.class_1269 checkHoldingBrush(net.minecraft.class_1937, net.minecraft.class_1657, java.lang.Runnable, java.lang.Runnable);
+  public static net.minecraft.class_1269 checkHoldingItem(net.minecraft.class_1937, net.minecraft.class_1657, java.util.function.Consumer<net.minecraft.class_1792>, java.lang.Runnable, net.minecraft.class_1792...);
+  public static net.minecraft.class_1269 checkHoldingBrush(net.minecraft.class_1937, net.minecraft.class_1657, java.lang.Runnable);
+  public static net.minecraft.class_265 getVoxelShapeByDirection(double, double, double, double, double, double, net.minecraft.class_2350);
+  public static boolean isReplaceable(net.minecraft.class_1750, net.minecraft.class_2350, int);
+  public static void onBreakCreative(net.minecraft.class_1937, net.minecraft.class_1657, net.minecraft.class_2338);
+  public static net.minecraft.class_2350 getSideDirection(net.minecraft.class_2680);
+  public static <T extends java.lang.Comparable<T>> T getStatePropertySafe(net.minecraft.class_1922, net.minecraft.class_2338, net.minecraft.class_2769<T>);
+  public static <T extends java.lang.Comparable<T>> T getStatePropertySafe(net.minecraft.class_2680, net.minecraft.class_2769<T>);
+}
